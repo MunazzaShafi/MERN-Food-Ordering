@@ -6,7 +6,7 @@ import {
   FormLabel,
   FormMessage,
 } from "@/components/ui/form";
-import { formatRs } from "@/lib/formatPrice";
+
 import { Input } from "@/components/ui/input";
 import { useFormContext } from "react-hook-form";
 
